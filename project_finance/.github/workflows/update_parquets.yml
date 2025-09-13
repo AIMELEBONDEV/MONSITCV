@@ -1,0 +1,38 @@
+name: Update Parquets
+
+on:
+  schedule:
+    - cron: "0 22 * * *"   # Tous les jours à 22h UTC (minuit heure Paris)
+  workflow_dispatch:       # Permet aussi de lancer manuellement
+
+jobs:
+  update-parquets:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Récupérer le code du repo
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Configurer Python
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 3. Installer les dépendances
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # 4. Lancer ton pipeline
+      - name: Run update_parquets.py
+        run: python scripts/update_parquets.py
+
+      # 5. Sauvegarder les fichiers Parquet comme artifacts
+      - name: Upload Parquet files
+        uses: actions/upload-artifact@v4
+        with:
+          name: parquet-files
+          path: data/parquet/*.parquet
