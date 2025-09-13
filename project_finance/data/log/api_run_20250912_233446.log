@@ -1,0 +1,12 @@
+2025-09-12 23:35:58,727 - INFO - enrich_daily_with_technicals.py exécuté avec succès
+2025-09-12 23:36:28,357 - INFO - fetch_daily_data.py exécuté avec succès
+2025-09-12 23:37:04,501 - INFO - fetch_indicators_data.py exécuté avec succès
+2025-09-12 23:37:15,272 - INFO - generate_trading_signals.py exécuté avec succès
+2025-09-12 23:38:36,797 - INFO - Début de la mise à jour des parquets via FastAPI
+2025-09-12 23:38:50,445 - INFO - enrich_daily_with_technicals.py exécuté avec succès
+2025-09-12 23:42:36,353 - INFO - update_parquets.py exécuté avec succès
+2025-09-12 23:42:48,754 - INFO - fetch_daily_data.py exécuté avec succès
+2025-09-12 23:43:35,646 - INFO - fetch_indicators_data.py exécuté avec succès
+2025-09-12 23:43:50,694 - INFO - generate_trading_signals.py exécuté avec succès
+2025-09-12 23:48:56,576 - INFO - update_parquets.py exécuté avec succès
+2025-09-12 23:48:56,578 - INFO - Fin de la mise à jour des parquets

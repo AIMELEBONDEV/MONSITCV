@@ -1,0 +1,25 @@
+tickers:
+  - symbol: AAPL
+    name: Apple
+  - symbol: MSFT
+    name: Microsoft
+  - symbol: GOOGL
+    name: Alphabet
+  - symbol: AMZN
+    name: Amazon
+  - symbol: META
+    name: Meta
+  - symbol: TSLA
+    name: Tesla
+  - symbol: NVDA
+    name: Nvidia
+  - symbol: JPM
+    name: JPMorgan
+  - symbol: JNJ
+    name: Johnson & Johnson
+  - symbol: V
+    name: Visa
+  - symbol: ^GSPC
+    name: S&P 500
+  - symbol: ^FCHI
+    name: CAC 40

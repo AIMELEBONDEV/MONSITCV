@@ -1,0 +1,214 @@
+2025-09-05 12:40:00 - INFO - AAPL récupéré
+2025-09-05 12:40:00 - INFO - MSFT récupéré
+2025-09-05 12:40:01 - INFO - GOOGL récupéré
+2025-09-05 12:40:04 - INFO - AMZN récupéré
+2025-09-05 12:40:04 - INFO - META récupéré
+2025-09-05 12:40:05 - INFO - TSLA récupéré
+2025-09-05 12:40:08 - INFO - NVDA récupéré
+2025-09-05 12:40:08 - INFO - JPM récupéré
+2025-09-05 12:40:09 - INFO - JNJ récupéré
+2025-09-05 12:40:12 - INFO - V récupéré
+2025-09-05 12:40:13 - INFO - ^GSPC récupéré
+2025-09-05 12:40:13 - INFO - ^FCHI récupéré
+2025-09-05 12:40:16 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-05 12:48:18 - INFO - AAPL récupéré
+2025-09-05 12:48:19 - INFO - MSFT récupéré
+2025-09-05 12:48:19 - INFO - GOOGL récupéré
+2025-09-05 12:48:22 - INFO - AMZN récupéré
+2025-09-05 12:48:23 - INFO - META récupéré
+2025-09-05 12:48:24 - INFO - TSLA récupéré
+2025-09-05 12:48:26 - INFO - NVDA récupéré
+2025-09-05 12:48:27 - INFO - JPM récupéré
+2025-09-05 12:48:28 - INFO - JNJ récupéré
+2025-09-05 12:48:30 - INFO - V récupéré
+2025-09-05 12:48:31 - INFO - ^GSPC récupéré
+2025-09-05 12:48:32 - INFO - ^FCHI récupéré
+2025-09-05 12:48:34 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-06 21:57:00 - INFO - AAPL récupéré
+2025-09-06 21:57:02 - INFO - MSFT récupéré
+2025-09-06 21:57:05 - INFO - GOOGL récupéré
+2025-09-06 21:57:09 - INFO - AMZN récupéré
+2025-09-06 21:57:11 - INFO - META récupéré
+2025-09-06 21:57:13 - INFO - TSLA récupéré
+2025-09-06 21:57:17 - INFO - NVDA récupéré
+2025-09-06 21:57:19 - INFO - JPM récupéré
+2025-09-06 21:57:21 - INFO - JNJ récupéré
+2025-09-06 21:57:25 - INFO - V récupéré
+2025-09-06 21:57:27 - ERROR - HTTP Error 404: 
+2025-09-06 21:57:27 - INFO - ^GSPC récupéré
+2025-09-06 21:57:29 - ERROR - HTTP Error 404: 
+2025-09-06 21:57:29 - INFO - ^FCHI récupéré
+2025-09-06 21:57:32 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-06 22:32:15 - ERROR - Erreur sur AAPL: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:17 - ERROR - Erreur sur MSFT: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:19 - ERROR - Erreur sur GOOGL: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:21 - ERROR - Erreur sur AMZN: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:23 - ERROR - Erreur sur META: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:25 - ERROR - Erreur sur TSLA: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:27 - ERROR - Erreur sur NVDA: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:29 - ERROR - Erreur sur JPM: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:31 - ERROR - Erreur sur JNJ: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:33 - ERROR - Erreur sur V: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:35 - ERROR - Erreur sur ^GSPC: 'NoneType' object has no attribute 'reset_index'
+2025-09-06 22:32:37 - ERROR - Erreur sur ^FCHI: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:03:19 - ERROR - Erreur analyst forecasts AAPL: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:19 - INFO - AAPL récupéré
+2025-09-07 21:03:20 - ERROR - Erreur analyst forecasts MSFT: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:20 - INFO - MSFT récupéré
+2025-09-07 21:03:20 - ERROR - Erreur analyst forecasts GOOGL: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:20 - INFO - GOOGL récupéré
+2025-09-07 21:03:23 - ERROR - Erreur analyst forecasts AMZN: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:23 - INFO - AMZN récupéré
+2025-09-07 21:03:24 - ERROR - Erreur analyst forecasts META: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:24 - INFO - META récupéré
+2025-09-07 21:03:25 - ERROR - Erreur analyst forecasts TSLA: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:25 - INFO - TSLA récupéré
+2025-09-07 21:03:28 - ERROR - Erreur analyst forecasts NVDA: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:28 - INFO - NVDA récupéré
+2025-09-07 21:03:29 - ERROR - Erreur analyst forecasts JPM: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:29 - INFO - JPM récupéré
+2025-09-07 21:03:30 - ERROR - Erreur analyst forecasts JNJ: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:30 - INFO - JNJ récupéré
+2025-09-07 21:03:33 - ERROR - Erreur analyst forecasts V: "None of [Index(['Date', 'To Grade', 'From Grade', 'Action', 'Firm'], dtype='object')] are in the [columns]"
+2025-09-07 21:03:33 - INFO - V récupéré
+2025-09-07 21:03:34 - ERROR - HTTP Error 404: 
+2025-09-07 21:03:34 - INFO - ^GSPC récupéré
+2025-09-07 21:03:35 - ERROR - HTTP Error 404: 
+2025-09-07 21:03:35 - INFO - ^FCHI récupéré
+2025-09-07 21:03:38 - INFO - Toutes les données sauvegardées dans data/parquet
+2025-09-07 21:22:14 - INFO - Extraction AAPL ...
+2025-09-07 21:22:16 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:16 - ERROR - Erreur AAPL: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:18 - INFO - Extraction MSFT ...
+2025-09-07 21:22:19 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:19 - ERROR - Erreur MSFT: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:21 - INFO - Extraction GOOGL ...
+2025-09-07 21:22:22 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:22 - ERROR - Erreur GOOGL: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:24 - INFO - Extraction AMZN ...
+2025-09-07 21:22:25 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:25 - ERROR - Erreur AMZN: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:27 - INFO - Extraction META ...
+2025-09-07 21:22:27 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:27 - ERROR - Erreur META: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:29 - INFO - Extraction TSLA ...
+2025-09-07 21:22:30 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:30 - ERROR - Erreur TSLA: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:32 - INFO - Extraction NVDA ...
+2025-09-07 21:22:33 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:33 - ERROR - Erreur NVDA: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:35 - INFO - Extraction JPM ...
+2025-09-07 21:22:35 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:35 - ERROR - Erreur JPM: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:37 - INFO - Extraction JNJ ...
+2025-09-07 21:22:38 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:38 - ERROR - Erreur JNJ: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:40 - INFO - Extraction V ...
+2025-09-07 21:22:41 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:41 - ERROR - Erreur V: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:43 - INFO - Extraction ^GSPC ...
+2025-09-07 21:22:44 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:44 - ERROR - Erreur ^GSPC: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:22:46 - INFO - Extraction ^FCHI ...
+2025-09-07 21:22:46 - INFO - Données sauvegardées dans data\parquet\indicators.parquet
+2025-09-07 21:22:46 - ERROR - Erreur ^FCHI: 'NoneType' object has no attribute 'reset_index'
+2025-09-07 21:43:10 - INFO - AAPL \u2705 indicators 1\u21921 | q_fin 5\u219215 | q_earn 5\u21925 | eps_fc 0\u21920 | reco 4\u21924
+2025-09-07 21:43:13 - INFO - MSFT \u2705 indicators 1\u21922 | q_fin 5\u219220 | q_earn 5\u219210 | eps_fc 0\u21920 | reco 4\u21928
+2025-09-07 21:43:17 - INFO - GOOGL \u2705 indicators 1\u21923 | q_fin 6\u219226 | q_earn 6\u219216 | eps_fc 0\u21920 | reco 4\u219212
+2025-09-07 21:43:20 - INFO - AMZN \u2705 indicators 1\u21924 | q_fin 5\u219231 | q_earn 5\u219221 | eps_fc 0\u21920 | reco 4\u219216
+2025-09-07 21:43:23 - INFO - META \u2705 indicators 1\u21925 | q_fin 5\u219236 | q_earn 5\u219226 | eps_fc 0\u21920 | reco 4\u219220
+2025-09-07 21:43:26 - INFO - TSLA \u2705 indicators 1\u21926 | q_fin 7\u219243 | q_earn 7\u219233 | eps_fc 0\u21920 | reco 4\u219224
+2025-09-07 21:43:30 - INFO - NVDA \u2705 indicators 1\u21927 | q_fin 6\u219249 | q_earn 6\u219239 | eps_fc 0\u21920 | reco 4\u219228
+2025-09-07 21:43:33 - INFO - JPM \u2705 indicators 1\u21928 | q_fin 7\u219256 | q_earn 7\u219246 | eps_fc 0\u21920 | reco 3\u219231
+2025-09-07 21:43:37 - INFO - JNJ \u2705 indicators 1\u21929 | q_fin 7\u219263 | q_earn 7\u219253 | eps_fc 0\u21920 | reco 4\u219235
+2025-09-07 21:43:40 - INFO - V \u2705 indicators 1\u219210 | q_fin 5\u219268 | q_earn 5\u219258 | eps_fc 0\u21920 | reco 4\u219239
+2025-09-07 21:43:43 - ERROR - HTTP Error 404: 
+2025-09-07 21:43:43 - INFO - ^GSPC \u2705 indicators 1\u219211 | q_fin 0\u219268 | q_earn 0\u219258 | eps_fc 0\u21920 | reco 0\u219239
+2025-09-07 21:43:47 - ERROR - HTTP Error 404: 
+2025-09-07 21:43:47 - INFO - ^FCHI \u2705 indicators 1\u219212 | q_fin 0\u219268 | q_earn 0\u219258 | eps_fc 0\u21920 | reco 0\u219239
+2025-09-12 21:45:21 - ERROR - AAPL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:45:35 - ERROR - MSFT \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:45:37 - ERROR - GOOGL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:45:40 - ERROR - AMZN \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:45:43 - ERROR - META \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:45:46 - ERROR - TSLA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:45:49 - ERROR - NVDA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:45:52 - ERROR - JPM \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:45:55 - ERROR - JNJ \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:45:57 - ERROR - V \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:46:00 - ERROR - ^GSPC \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:46:03 - ERROR - ^FCHI \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:13 - ERROR - AAPL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:16 - ERROR - MSFT \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:19 - ERROR - GOOGL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:22 - ERROR - AMZN \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:24 - ERROR - META \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:27 - ERROR - TSLA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:30 - ERROR - NVDA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:33 - ERROR - JPM \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:36 - ERROR - JNJ \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:39 - ERROR - V \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:42 - ERROR - ^GSPC \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 21:59:45 - ERROR - ^FCHI \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:19:54 - ERROR - AAPL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:19:56 - ERROR - MSFT \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:01 - ERROR - GOOGL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:04 - ERROR - AMZN \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:07 - ERROR - META \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:10 - ERROR - TSLA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:13 - ERROR - NVDA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:16 - ERROR - JPM \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:19 - ERROR - JNJ \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:22 - ERROR - V \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:25 - ERROR - ^GSPC \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 22:20:28 - ERROR - ^FCHI \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:31 - ERROR - AAPL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:34 - ERROR - MSFT \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:36 - ERROR - GOOGL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:39 - ERROR - AMZN \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:42 - ERROR - META \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:45 - ERROR - TSLA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:48 - ERROR - NVDA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:50 - ERROR - JPM \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:53 - ERROR - JNJ \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:56 - ERROR - V \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:36:59 - ERROR - ^GSPC \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:37:02 - ERROR - ^FCHI \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:29 - ERROR - AAPL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:32 - ERROR - MSFT \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:35 - ERROR - GOOGL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:38 - ERROR - AMZN \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:41 - ERROR - META \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:44 - ERROR - TSLA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:46 - ERROR - NVDA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:49 - ERROR - JPM \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:52 - ERROR - JNJ \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:55 - ERROR - V \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:41:58 - ERROR - ^GSPC \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:42:01 - ERROR - ^FCHI \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:42:52 - INFO - AAPL \u2705 indicators 1\u219213 | q_fin 5\u219268 | q_earn 5\u219258 | eps_fc 0\u21920 | reco 4\u219239
+2025-09-12 23:42:56 - INFO - MSFT \u2705 indicators 1\u219214 | q_fin 5\u219268 | q_earn 5\u219258 | eps_fc 0\u21920 | reco 4\u219239
+2025-09-12 23:42:59 - INFO - GOOGL \u2705 indicators 1\u219215 | q_fin 6\u219268 | q_earn 6\u219258 | eps_fc 0\u21920 | reco 4\u219239
+2025-09-12 23:43:03 - INFO - AMZN \u2705 indicators 1\u219216 | q_fin 5\u219268 | q_earn 5\u219258 | eps_fc 0\u21920 | reco 4\u219239
+2025-09-12 23:43:07 - INFO - META \u2705 indicators 1\u219217 | q_fin 5\u219268 | q_earn 5\u219258 | eps_fc 0\u21920 | reco 4\u219239
+2025-09-12 23:43:10 - INFO - TSLA \u2705 indicators 1\u219218 | q_fin 7\u219268 | q_earn 7\u219258 | eps_fc 0\u21920 | reco 4\u219239
+2025-09-12 23:43:14 - INFO - NVDA \u2705 indicators 1\u219219 | q_fin 6\u219268 | q_earn 6\u219258 | eps_fc 0\u21920 | reco 4\u219239
+2025-09-12 23:43:17 - INFO - JPM \u2705 indicators 1\u219220 | q_fin 7\u219268 | q_earn 7\u219258 | eps_fc 0\u21920 | reco 4\u219240
+2025-09-12 23:43:21 - INFO - JNJ \u2705 indicators 1\u219221 | q_fin 7\u219268 | q_earn 7\u219258 | eps_fc 0\u21920 | reco 4\u219240
+2025-09-12 23:43:24 - INFO - V \u2705 indicators 1\u219222 | q_fin 5\u219268 | q_earn 5\u219258 | eps_fc 0\u21920 | reco 4\u219240
+2025-09-12 23:43:29 - ERROR - 404 Client Error: Not Found for url: https://query2.finance.yahoo.com/v10/finance/quoteSummary/%5EGSPC?modules=recommendationTrend&corsDomain=finance.yahoo.com&formatted=false&symbol=%5EGSPC&crumb=VL91io1FgbV
+2025-09-12 23:43:29 - INFO - ^GSPC \u2705 indicators 1\u219223 | q_fin 0\u219268 | q_earn 0\u219258 | eps_fc 0\u21920 | reco 0\u219240
+2025-09-12 23:43:33 - ERROR - 404 Client Error: Not Found for url: https://query2.finance.yahoo.com/v10/finance/quoteSummary/%5EFCHI?modules=recommendationTrend&corsDomain=finance.yahoo.com&formatted=false&symbol=%5EFCHI&crumb=VL91io1FgbV
+2025-09-12 23:43:33 - INFO - ^FCHI \u2705 indicators 1\u219224 | q_fin 0\u219268 | q_earn 0\u219258 | eps_fc 0\u21920 | reco 0\u219240
+2025-09-12 23:47:54 - ERROR - AAPL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:47:57 - ERROR - MSFT \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:00 - ERROR - GOOGL \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:03 - ERROR - AMZN \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:06 - ERROR - META \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:09 - ERROR - TSLA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:12 - ERROR - NVDA \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:15 - ERROR - JPM \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:18 - ERROR - JNJ \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:21 - ERROR - V \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:23 - ERROR - ^GSPC \u274c Too Many Requests. Rate limited. Try after a while.
+2025-09-12 23:48:26 - ERROR - ^FCHI \u274c Too Many Requests. Rate limited. Try after a while.
